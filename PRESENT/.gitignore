@@ -1,0 +1,28 @@
+# Tệp Vivado sinh khi build và mô phỏng
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+xsim.dir/
+*.wdb
+*.dcp
+*.bit
+*.jou
+*.log
+
+# Tệp làm việc và đầu ra Vitis
+.metadata/
+Debug/
+Release/
+*.elf
+*.xsa
+
+# Python và chương trình đã biên dịch
+__pycache__/
+*.pyc
+*.exe
+*.tmp/
+vitis_workspace/design_1_wrapper/
